@@ -1,0 +1,8 @@
+pip install -r requirements.txt
+
+npm run dev -- frontend
+python run.py --backend        run all 3 in diff terminal
+npm start --agent
+
+Remove-Item -Path "$env:APPDATA\eet-agent\config.json" -ErrorAction SilentlyContinue
+

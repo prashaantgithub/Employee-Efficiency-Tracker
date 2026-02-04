@@ -1,0 +1,29 @@
+{
+  "name": "eet-agent",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "description": "Desktop Activity Tracker Agent",
+  "author": "EET Team",
+  "license": "MIT",
+  "scripts": {
+    "start": "electron .",
+    "build": "electron-builder"
+  },
+  "dependencies": {
+    "active-win": "^7.7.2",
+    "axios": "^1.6.2",
+    "electron-store": "^8.1.0",
+    "node-fetch": "^2.7.0"
+  },
+  "devDependencies": {
+    "electron": "^28.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.eet.agent",
+    "productName": "EET Agent",
+    "win": {
+      "target": "nsis"
+    }
+  }
+}

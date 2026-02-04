@@ -1,0 +1,17 @@
+# Python / Backend
+__pycache__/
+*.pyc
+.env
+sql_app.db
+*.sqlite3
+
+# Node / Frontend / Agent
+node_modules/
+dist/
+build/
+.DS_Store
+npm-debug.log*
+
+# IDE / OS specific
+.vscode/
+.idea/

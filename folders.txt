@@ -1,0 +1,67 @@
+EET/
+├── backend/
+│   ├── app/
+│   │   ├── core/
+│   │   │   ├── config.py
+│   │   │   ├── database.py
+│   │   │   └── security.py
+│   │   ├── models/
+│   │   │   ├── user.py
+│   │   │   ├── team.py
+│   │   │   ├── activity.py
+│   │   │   └── leave.py
+│   │   ├── schemas/
+│   │   │   ├── auth.py
+│   │   │   ├── user.py
+│   │   │   ├── team.py
+│   │   │   └── activity.py
+│   │   ├── routers/
+│   │   │   ├── auth.py
+│   │   │   ├── admin.py
+│   │   │   ├── employee.py
+│   │   │   ├── dashboard.py
+│   │   │   └── telemetry.py
+│   │   ├── services/
+│   │   │   ├── ml_engine.py
+│   │   │   ├── anomaly.py
+│   │   │   └── scoring.py
+│   │   ├── __init__.py
+│   │   └── main.py
+│   ├── ml_models/
+│   ├── requirements.txt
+│   └── run.py
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   │   ├── assets/
+│   │   ├── components/
+│   │   ├── context/
+│   │   │   └── AuthContext.jsx
+│   │   ├── pages/
+│   │   │   ├── Login.jsx
+│   │   │   ├── AdminDashboard.jsx
+│   │   │   ├── TeamLeadDashboard.jsx
+│   │   │   └── EmployeeDashboard.jsx
+│   │   ├── services/
+│   │   │   └── api.js
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   ├── index.html
+│   ├── package.json
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│   └── vite.config.js
+└── agent/
+    ├── src/
+    │   ├── collectors/
+    │   │   ├── activity.js
+    │   │   └── idle.js
+    │   ├── store/
+    │   │   └── localdb.js
+    │   ├── utils/
+    │   │   └── sync.js
+    │   ├── main.js
+    │   ├── preload.js
+    │   └── config.js
+    └── package.json
